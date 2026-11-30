@@ -1,0 +1,8 @@
+01-asztal.png
+02-start-menu.png
+03-fajlkezelo.png
+04-szoftverkozpont.png
+05-libreoffice.png
+06-telepito.png07_controlpanel_1.png
+07_controlpanel_2.png
+07_controlpanel_3.png
