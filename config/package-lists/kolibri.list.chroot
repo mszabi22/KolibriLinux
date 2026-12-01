@@ -106,6 +106,8 @@ grub-efi-amd64-signed
 shim-signed
 efibootmgr
 fwupd
+gnome-disk-utility
+
 
 # --- Windows-szerű asztal ---
 xfce4-whiskermenu-plugin
