@@ -11,12 +11,12 @@ windowPlacement:    center
 strings:
     productName:         Kolibri Linux
     shortProductName:    Kolibri
-    version:             26.10
-    shortVersion:        26.10
-    versionedName:       Kolibri Linux 26.10
-    shortVersionedName:  Kolibri Linux 26.10
+    version:             2026
+    shortVersion:        2026
+    versionedName:       Kolibri Linux
+    shortVersionedName:  Kolibri Linux
     bootloaderEntryName: Kolibri Linux
-    productUrl:          "https://sleepy.hu"
+    productUrl:          "https://kolibrilinux.sleepy.hu"
     supportUrl:          ""
     knownIssuesUrl:      ""
     releaseNotesUrl:     ""
