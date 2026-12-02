@@ -48,7 +48,7 @@ SERVICES = {
     5432: "postgres", 5900: "vnc", 6379: "redis", 8006: "proxmox", 8008: "matrix",
     8080: "web (alt)", 8096: "jellyfin", 8443: "https (alt)", 8448: "matrix (fed)",
     9090: "cockpit", 9100: "nyomtató", 11100: "veyon", 11400: "veyon-demo",
-    25565: "minecraft", 32400: "plex", 51820: "wireguard", 53317: "localsend",
+    25565: "minecraft", 32400: "plex", 51820: "wireguard", 53317: "localsend", 5678: "winbox",
 }
 
 
